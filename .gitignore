@@ -1,0 +1,5 @@
+﻿node_modules/
+package-lock.json
+cv_text.txt
+cv_links.txt
+.stylelintrc.json
